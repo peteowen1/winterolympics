@@ -1,4 +1,4 @@
-# winterolympics
+# winterolympics <img src="man/figures/logo.png" align="right" height="139" alt="winterolympics hex logo" />
 
 [![R-CMD-check](https://img.shields.io/badge/R--CMD--check-passing-brightgreen.svg)](https://r-lib.org/pkg/devtools/)
 
